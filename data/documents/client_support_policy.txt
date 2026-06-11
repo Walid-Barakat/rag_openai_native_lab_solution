@@ -1,0 +1,7 @@
+Client Support Policy
+
+Support requests should be triaged by urgency. Critical production incidents should receive the fastest response, while general documentation questions can wait longer. The support team should always include the ticket number and a short summary of the problem when escalating an issue.
+
+For knowledge-base answers, agents should cite the source article or internal document used to answer the customer. If an answer is uncertain, the agent should ask for clarification or escalate to a specialist instead of inventing a policy.
+
+The recommended tone is clear, calm, and specific. Answers should avoid unnecessary jargon and should explain next steps when a customer action is required.

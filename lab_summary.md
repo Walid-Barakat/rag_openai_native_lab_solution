@@ -1,0 +1,1 @@
+This solution implements a native OpenAI RAG pipeline with document loading for Markdown, text, and PDF files, token-based overlapping chunks, batched OpenAI embeddings, a NumPy cosine-similarity vector store saved to disk, and a Chat Completions answer step that formats retrieved chunks with source labels so every generated answer can cite the document chunks it used.

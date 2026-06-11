@@ -1,0 +1,9 @@
+.env
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/vector_store/*.npy
+data/vector_store/*.jsonl
+data/outputs/*.json
+.cache/
+.DS_Store

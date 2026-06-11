@@ -1,0 +1,7 @@
+openai>=1.40.0
+numpy>=1.26.0
+python-dotenv>=1.0.1
+PyPDF2>=3.0.1
+tiktoken>=0.7.0
+ipykernel>=6.29.0
+notebook>=7.0.0
